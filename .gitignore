@@ -1,0 +1,11 @@
+# DHS data must never be committed (the DHS Program does not allow redistribution)
+data/
+*.sav
+*.dta
+# record-level model predictions derived from the data
+*.rds
+# R and editor files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj

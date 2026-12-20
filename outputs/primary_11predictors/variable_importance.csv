@@ -1,0 +1,23 @@
+"model","variable","value","n_columns","value_per_column"
+"BART","media",0.0529521065775679,1,0.0529521065775679
+"BART","mo_age_at_birth",0.135723600658013,3,0.0452412002193375
+"BART","paternalEdu",0.133865482471468,3,0.0446218274904892
+"BART","PaternalOcup",0.169335935835258,4,0.0423339839588146
+"BART","Region",0.123488148103952,3,0.0411627160346508
+"BART","Religion_",0.0394083001627984,1,0.0394083001627984
+"BART","V025",0.0388073949694433,1,0.0388073949694433
+"BART","V106",0.133695012913069,3,0.0445650043043563
+"BART","V714",0.0413857470402223,1,0.0413857470402223
+"BART","Wealth_",0.0881625938648006,2,0.0440812969324003
+"BART","WomenDecision",0.0431756774034077,1,0.0431756774034077
+"Spike & Slab (MIP)","mo_age_at_birth",0.9904,3,NA
+"Spike & Slab (MIP)","V714",0,1,NA
+"Spike & Slab (MIP)","V106",0.0268,3,NA
+"Spike & Slab (MIP)","WomenDecision",0,1,NA
+"Spike & Slab (MIP)","paternalEdu",0,3,NA
+"Spike & Slab (MIP)","PaternalOcup",0.0204,4,NA
+"Spike & Slab (MIP)","Region",0,3,NA
+"Spike & Slab (MIP)","V025",0,1,NA
+"Spike & Slab (MIP)","Wealth_",0.9044,2,NA
+"Spike & Slab (MIP)","Religion_",0,1,NA
+"Spike & Slab (MIP)","media",0,1,NA
