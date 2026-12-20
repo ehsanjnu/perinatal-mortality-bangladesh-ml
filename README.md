@@ -2,7 +2,7 @@
 
 Analysis code and aggregate results for the manuscript *"Perinatal mortality trends in Bangladesh and the limits of
 machine-learning prediction from survey data: a pooled analysis of five Demographic and Health Surveys, 2007-2022"*
-[[AUTHORS: add journal, DOI and citation when available]].
+
 
 ## What is and is not in this repository
 
@@ -80,8 +80,8 @@ source("scripts/02_addon_analyses_11predictors.R")    # same R session; refits f
 
 ## Use of AI tools
 
-[[AUTHORS: state truthfully whether and how AI tools were used for code or documentation, consistent with the manuscript declaration.]]
+During the preparation of this repository and the associated manuscript, the authors used Google Gemini and Claude AI for R code review/assistance, documentation drafting, and language editing. All scripts, outputs, and text were reviewed and verified by the authors, who take full responsibility for the final content and results.
 
 ## Licence
 
-MIT, see `LICENSE` ([[AUTHORS: change if another licence is preferred]]). The survey data remain subject to the DHS Program terms of use.
+MIT, see `LICENSE`. The survey data remain subject to the DHS Program terms of use.
